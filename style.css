@@ -1,0 +1,30 @@
+        /* 
+        素材：
+        1、大盒子 宽度677px,背景色 #badef5
+        2、内容盒子 宽度610px,背景色 #fff,内边距20px
+        */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            width: 677px;
+            background-color: #badef5;
+            margin: 0 auto;
+        }
+
+        .content {
+            width: 610px;
+            background-color: #fff;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .content img {
+            width: 100%;
+        }
+
+        .content video {
+            width: 100%;
+        }
