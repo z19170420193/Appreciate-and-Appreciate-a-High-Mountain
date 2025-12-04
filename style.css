@@ -2,6 +2,7 @@
         素材：
         1、大盒子 宽度677px,背景色 #badef5
         2、内容盒子 宽度610px,背景色 #fff,内边距20px
+        3、字号16px 行高27px
         */
         * {
             margin: 0;
@@ -20,11 +21,21 @@
             margin: 0 auto;
             padding: 20px;
         }
-
-        .content img {
-            width: 100%;
+        .content>p {
+            font-size: 16px;
+            text-indent: 2em;
+        }
+        .shi {
+            text-align: center;
+            font-size: 16px;
+            line-height: 27px;
+            font-weight: 700;
+        }
+        .shi h5 {
+            font-size: 20px;
         }
 
+        .content img,
         .content video {
             width: 100%;
         }
